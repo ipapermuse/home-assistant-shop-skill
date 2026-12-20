@@ -1,7 +1,7 @@
 # Home Assistant Shop Automation Skill
 # Home Assistant 店面自動化技能
 
-**Company website / 公司網站:** [iPaper Shop](https://ipapershop.com.tw) — built by iPaper, Taichung, Taiwan. / 由台中 iPaper 製作。
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper, Taichung, Taiwan. / 由台中 iPaper 製作。
 
 **Keywords / 關鍵字:** Home Assistant, shop automation, store automation, retail store, bookstore, cafe, small business, opening routine, closing routine, open shop, close shop, shop lights, background music, weather broadcast, rain alert, radar rain, Mushroom dashboard, responsive dashboard, Sonoff, eWeLink, Music Assistant, Google Home backup, vacuum robot, outdoor sign light, air purifier, temperature humidity, AI assistant skill, agent skill
 
