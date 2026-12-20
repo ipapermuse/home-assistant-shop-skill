@@ -12,14 +12,15 @@ tags: [home-assistant, shop, store, retail, bookstore, cafe, small-business, ope
 # Home Assistant Shop Automation Skill
 # Home Assistant 店面自動化技能
 
-**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan. / 由台中 iPaper® 製作。
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan (24.183177, 120.647252). / 由台灣台中 iPaper® 製作（店面 GPS：24.183177, 120.647252）。
 
 > This file is meant to be copied, adapted, and applied by another AI assistant or human.
 > Replace every `<placeholder>` with your own entities. Never publish tokens, passwords,
-> private IP addresses, MAC addresses, exact coordinates, or account names.
+> private IP addresses, MAC addresses, exact private coordinates, or account names.
+> (The public shop GPS in the header above is the one exception.)
 >
 > 這份檔案就是要讓別人複製、改寫、套用的。把每個 `<placeholder>` 換成你自己的實體。
-> 絕對不要公開權杖、密碼、私人 IP、MAC 位址、精確座標或帳號名稱。
+> 絕對不要公開權杖、密碼、私人 IP、MAC 位址、精確私人座標或帳號名稱。（開頭公開店面 GPS 除外。）
 
 ---
 
@@ -560,14 +561,14 @@ Every HA task, in order:
 ## 10. Security for publishing skills / 發布技能的安全規則
 
 - Publish the method, never the secrets: no tokens, passwords, cookies, private
-  IPs, MAC addresses, exact coordinates, tailnet names, or account emails.
+  IPs, MAC addresses, exact private coordinates, tailnet names, or account emails.
 - Generalise entity IDs to placeholders (`<switch.master>`, `<media_player.group>`).
   Device roles and order are the valuable part; serial numbers are not.
 - Before publishing, grep your own file for IP patterns, token-like strings,
   and coordinates. Then read it once more as a stranger.
 
 - 發布方法，絕不發布秘密：不要權杖、密碼、cookie、私人 IP、MAC 位址、
-  精確座標、tailnet 名稱、帳號 email。
+  精確私人座標、tailnet 名稱、帳號 email。
 - 實體 ID 一般化成 placeholder（`<switch.master>`、`<media_player.group>`）。
   有價值的是裝置角色和順序，不是序號。
 - 發布前用 grep 掃自己的檔案：IP 樣式、像權杖的字串、座標。
