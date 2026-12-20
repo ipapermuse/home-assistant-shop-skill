@@ -10,7 +10,7 @@ tags: [home-assistant, shop, store, retail, bookstore, cafe, small-business, ope
 # Home Assistant Shop Automation Skill
 # Home Assistant 店面自動化技能
 
-**Company website / 公司網站:** [iPaper Shop](https://ipapershop.com.tw) — built by iPaper, Taichung, Taiwan. / 由台中 iPaper 製作。
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper, Taichung, Taiwan. / 由台中 iPaper 製作。
 
 > This file is meant to be copied, adapted, and applied by another AI assistant or human.
 > Replace every `<placeholder>` with your own entities. Never publish tokens, passwords,
