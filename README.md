@@ -1,7 +1,7 @@
 # Home Assistant Shop Automation Skill
 # Home Assistant 店面自動化技能
 
-**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan. / 由台中 iPaper® 製作。
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan (24.183177, 120.647252). / 由台灣台中 iPaper® 製作（店面 GPS：24.183177, 120.647252）。
 
 **Trademark / 商標:** iPaper® is a registered trademark in Taiwan. Code and content may be reused under their license; the iPaper® name and logo may not be used to imply origin or endorsement. / iPaper® 為台灣註冊商標；程式與內容可依其授權再利用，但不得使用 iPaper® 名稱或標誌冒充來源或背書。
 
@@ -137,7 +137,7 @@ Home Assistant, shop automation, store automation, retail store, bookstore, cafe
 
 Home Assistant、店面自動化、商店自動化、零售店、書店、咖啡店、小店經營、開班、關班、上下班、開店流程、關店流程、店面燈光、背景音樂、天氣播報、降雨警報、雷達降雨、Mushroom 儀表板、響應式面板、Sonoff、eWeLink、Music Assistant、Google Home 備援、掃地機器人、戶外招牌燈、空氣清淨機、溫濕度、AI 助理技能、Agent Skill
 
-No tokens, passwords, private IPs, MAC addresses, or coordinates are included.
-不含權杖、密碼、私人 IP、MAC 位址或座標。
+No tokens, passwords, private IPs, MAC addresses, or private coordinates are included; the only coordinates shown are the public shop location above.
+不含權杖、密碼、私人 IP、MAC 位址或私人座標；文中座標只有上面公開店面位置。
 
 License / 授權: CC BY 4.0
