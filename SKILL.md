@@ -3,6 +3,8 @@ name: home-assistant-shop-automation
 description: A bilingual, field-tested Home Assistant skill for a small shop, built by an owner and an AI assistant talking, testing, and correcting each other in the real store. Covers dashboard design, open/close routines, music, weather broadcasts, rain alerts, backup paths, and verification. / 一份中英雙語、在真實店面裡由老闆與 AI 助理對話、實測、互相糾正做出來的 Home Assistant 技能。涵蓋儀表板設計、開班／關班流程、音樂、天氣播報、降雨警報、備援路徑與驗證。
 license: CC BY 4.0
 homepage: https://ipapershop.com.tw
+
+**Trademark / 商標:** iPaper® is a registered trademark in Taiwan. Code and content may be reused under their license; the iPaper® name and logo may not be used to imply origin or endorsement. / iPaper® 為台灣註冊商標；程式與內容可依其授權再利用，但不得使用 iPaper® 名稱或標誌冒充來源或背書。
 keywords: [Home Assistant, shop automation, store automation, retail store, bookstore, cafe, small business, opening routine, closing routine, open shop, close shop, shop lights, background music, weather broadcast, rain alert, radar rain, Mushroom dashboard, responsive dashboard, Sonoff, eWeLink, Music Assistant, Google Home backup, vacuum robot, outdoor sign light, air purifier, temperature humidity, AI assistant skill, agent skill]
 tags: [home-assistant, shop, store, retail, bookstore, cafe, small-business, opening-routine, closing-routine, lights, music, weather, rain-alert, mushroom-dashboard, sonoff, music-assistant, agent-skill]
 ---
@@ -10,7 +12,7 @@ tags: [home-assistant, shop, store, retail, bookstore, cafe, small-business, ope
 # Home Assistant Shop Automation Skill
 # Home Assistant 店面自動化技能
 
-**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper, Taichung, Taiwan. / 由台中 iPaper 製作。
+**Company website / 公司網站:** [iPapershop](https://ipapershop.com.tw) — built by iPaper®, Taichung, Taiwan. / 由台中 iPaper® 製作。
 
 > This file is meant to be copied, adapted, and applied by another AI assistant or human.
 > Replace every `<placeholder>` with your own entities. Never publish tokens, passwords,
