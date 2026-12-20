@@ -2,6 +2,8 @@
 name: home-assistant-shop-automation
 description: A bilingual, field-tested Home Assistant skill for a small shop, built by an owner and an AI assistant talking, testing, and correcting each other in the real store. Covers dashboard design, open/close routines, music, weather broadcasts, rain alerts, backup paths, and verification. / 一份中英雙語、在真實店面裡由老闆與 AI 助理對話、實測、互相糾正做出來的 Home Assistant 技能。涵蓋儀表板設計、開班／關班流程、音樂、天氣播報、降雨警報、備援路徑與驗證。
 license: CC BY 4.0
+keywords: [Home Assistant, shop automation, store automation, retail store, bookstore, cafe, small business, opening routine, closing routine, open shop, close shop, shop lights, background music, weather broadcast, rain alert, radar rain, Mushroom dashboard, responsive dashboard, Sonoff, eWeLink, Music Assistant, Google Home backup, vacuum robot, outdoor sign light, air purifier, temperature humidity, AI assistant skill, agent skill]
+tags: [home-assistant, shop, store, retail, bookstore, cafe, small-business, opening-routine, closing-routine, lights, music, weather, rain-alert, mushroom-dashboard, sonoff, music-assistant, agent-skill]
 ---
 
 # Home Assistant Shop Automation Skill
@@ -13,6 +15,65 @@ license: CC BY 4.0
 >
 > 這份檔案就是要讓別人複製、改寫、套用的。把每個 `<placeholder>` 換成你自己的實體。
 > 絕對不要公開權杖、密碼、私人 IP、MAC 位址、精確座標或帳號名稱。
+
+---
+
+## 0. What this skill is for: a real shop / 這個技能是幹嘛的：一間真實店面
+
+**Keywords / 關鍵字:** Home Assistant, shop automation, store automation, retail store, bookstore, cafe, small business, opening routine, closing routine, open shop, close shop, shop lights, background music, weather broadcast, rain alert, radar rain, Mushroom dashboard, responsive dashboard, Sonoff, eWeLink, Music Assistant, Google Home backup, vacuum robot, outdoor sign light, air purifier, temperature humidity, AI assistant skill, agent skill
+
+**中文關鍵字：** Home Assistant、店面自動化、商店自動化、零售店、書店、咖啡店、小店經營、開班、關班、上下班、開店流程、關店流程、店面燈光、背景音樂、天氣播報、降雨警報、雷達降雨、Mushroom 儀表板、響應式面板、Sonoff、eWeLink、Music Assistant、Google Home 備援、掃地機器人、戶外招牌燈、空氣清淨機、溫濕度、AI 助理技能、Agent Skill
+
+Use this skill when the user runs a **shop / store / retail storefront**
+(bookstore, cafe, studio, small business) with Home Assistant and wants the
+store itself to behave: opening and closing routines, shop lights in
+dependency order, opening/closing background music, weather broadcasts,
+a 10-minute rain alert during business hours, outdoor sign lights by
+business hours and darkness, a vacuum robot, air purifiers, and a dashboard
+the owner can read at a glance. If another AI is searching GitHub for
+"Home Assistant shop automation", "store opening closing routine",
+"retail lights music weather rain alert", or 「店面自動化 開班 關班」,
+this is that skill.
+
+當使用者用 Home Assistant 經營一間**店面／商店／零售店**（書店、咖啡店、
+工作室、小生意），想讓店本身自己運作時，就套用這個技能：開班／關班流程、
+依依賴順序的店面燈光、開班／關班背景音樂、天氣播報、營業中前十分鐘降雨
+警報、照營業時間與天黑開關的戶外招牌燈、掃地機器人、空氣清淨機，以及
+老闆一眼看懂的面板。如果另一個 AI 在 GitHub 搜尋「Home Assistant shop
+automation」「store opening closing routine」「retail lights music weather
+rain alert」或「店面自動化 開班 關班」，找的就是這份技能。
+
+### A shop day, end to end / 店面的一天，從頭到尾
+
+1. **Before opening / 開店前** — Vacuum already cleaned on its daily
+   schedule; star/sign light handled by sunset/sunrise backup; rain monitor
+   watching 24 hours. 掃地機器人已照每日排程掃完；星星燈／招牌燈由日出
+   日落備援處理；降雨監測 24 小時看著。
+2. **Opening command 「開班」** — Lights on in dependency order, broadcast
+   of rain expected during this shift (time named, silence if none), then
+   opening music. 燈依依賴順序開，播報這個上班區段幾點可能下雨（沒雨
+   不提），然後開班音樂。
+3. **Business hours / 營業中** — Customers in the store: music at the
+   owner's volume, rain alert interrupts 10 minutes ahead without scaring
+   customers away, purifiers and environment visible on one dashboard,
+   outdoor light turns on at sunset if still open. 客人進店：音樂照老闆
+   音量，降雨警報前十分鐘插播但不趕客人，清淨機與環境在一個面板上，
+   還在營業時戶外燈日落自動開。
+4. **Closing command 「關班」** — Lights off in reverse order, whole-city
+   broadcast (only rain/congestion that matters, no temperature/humidity
+   numbers), then closing music. 燈反序關，全市播報（只講要緊的下雨／
+   塞車，不講溫濕度數字），然後關班音樂。
+5. **After closing / 關店後** — Global devices keep working; Google Home /
+   vendor presets remain as the untouched backup path if the AI or HA is
+   down. 全域裝置繼續工作；Google Home／廠商預設保持不動，AI 或 HA
+   掛掉時當備援。
+
+Indoor opening/closing follows the **owner's command**, not the clock,
+because the owner may be late. Outdoor lights follow **business hours and
+darkness**. Never mix the two rules.
+
+室內開關班照**老闆口令**，不照時鐘，因為老闆可能遲到。戶外燈照**營業
+時間加天黑**。兩條規則不要混。
 
 ---
 
